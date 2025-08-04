@@ -1,0 +1,21 @@
+Movie Name,Screen,Date,Show Time,Number of Tickets Sold,Price of the Ticket,Avg Rating
+Inception,Screen 2,2025-08-11,18:00,210,150,8.7
+Joker,Screen 3,2025-08-13,14:00,132,180,8.1
+The Dark Knight,Screen 1,2025-08-05,20:00,287,200,9.1
+Dune,Screen 4,2025-08-09,12:00,160,120,7.8
+Interstellar,Screen 2,2025-08-10,16:00,198,250,8.6
+Parasite,Screen 3,2025-08-17,19:00,153,200,8.4
+Avengers: Endgame,Screen 1,2025-08-18,21:00,300,250,9.2
+The Batman,Screen 4,2025-08-04,10:00,110,150,7.5
+Oppenheimer,Screen 2,2025-08-15,13:00,175,180,8.8
+Spider-Man: No Way Home,Screen 3,2025-08-12,15:00,266,200,8.3
+Inception,Screen 1,2025-08-20,11:00,195,150,8.7
+Joker,Screen 4,2025-08-07,17:00,143,120,8.0
+The Dark Knight,Screen 3,2025-08-08,19:00,270,180,9.0
+Dune,Screen 2,2025-08-06,14:00,155,150,7.9
+Interstellar,Screen 1,2025-08-14,18:00,200,250,8.5
+Parasite,Screen 4,2025-08-16,20:00,147,200,8.2
+Avengers: Endgame,Screen 2,2025-08-19,22:00,290,250,9.1
+The Batman,Screen 3,2025-08-21,13:00,130,180,7.6
+Oppenheimer,Screen 1,2025-08-22,16:00,180,200,8.9
+Spider-Man: No Way Home,Screen 4,2025-08-23,15:00,250,150,8.4
